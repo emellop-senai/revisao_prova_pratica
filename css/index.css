@@ -3,3 +3,33 @@
     margin: 0;
     box-sizing: border-box;
 }
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header img {
+    width: 5vw;
+    height: 4vw;
+}
+
+#navegacao ul {
+    display: flex;
+    gap: 1rem;
+}
+
+#navegacao ul a {
+    text-decoration: none;
+    color: black;
+}
+
+#navegacao ul li {
+    list-style: none;
+}
